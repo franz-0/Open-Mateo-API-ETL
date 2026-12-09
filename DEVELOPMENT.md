@@ -224,6 +224,8 @@ pytest was not installed in the existing virtual environment.
 | Gold Parquet export | Successful |
 | 5-city pipeline run | 240 hourly rows |
 | 19-city pipeline run | 912 hourly rows |
+| 19-city pipeline run | 5472 hourly rows |
+| 20-city pipeline run | 5760 hourly rows |
 | Databricks Volume upload | All 3 Gold Parquet files uploaded |
 | Unit-test suite | 3 tests passed |
 
