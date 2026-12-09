@@ -67,6 +67,7 @@ Tests cover API request and Bronze storage behavior, Silver transformation outpu
 
 ```text
 main.py                 Pipeline entry point
+dashboard.py            Analytics Dashboard
 src/config.py           Cities and configuration
 src/extract.py          Open-Meteo extraction
 src/transform.py        Silver transformations
@@ -88,3 +89,6 @@ For the implementation chronology and the issues encountered during development,
 - `gold_daily_city_summary`
 - `gold_city_part_of_day`
 - `gold_city_extremes`
+
+## Author
+Francis Benitez
