@@ -17,7 +17,7 @@ CITIES = {
     "Batangas": (13.7563, 121.0583),
     "Cagayan de Oro": (8.4590, 124.6298),
     "Puerto Princesa": (9.7420, 118.7910),
-    "Tabaco": (12.3628, 123.6250),
+    "General Santos": (6.1164, 125.1716),
     "Zamboanga City": (6.9214, 122.0790),
     "Ligao": (13.1940, 123.5290),
     "Tabaco City": (12.3628, 123.6250),
