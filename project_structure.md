@@ -7,6 +7,7 @@ openmateo_epi_etl/
 | └── gold/               # contains aggregated data -> later trasfer to databricks volume
 ├── main.py               # Pipeline orchestrator 
 |                           (runs Extract -> Transform -> Load -> Gold -> Upload)
+├── dashboard.py          # Analytics Dashboard 
 ├── database/             # Save duckdb database
 ├── utils/                # Utilitydirectory
 | └── logger.py           # File and console logging
