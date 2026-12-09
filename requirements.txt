@@ -1,0 +1,10 @@
+pandas
+pyarrow
+requests
+python-dotenv
+sqlalchemy
+psycopg2-binary
+streamlit
+duckdb
+databricks-sdk
+pytest
